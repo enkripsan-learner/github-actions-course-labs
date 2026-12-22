@@ -1,2 +1,3 @@
 Hello from the GitHub Actions course!
 My name is:
+My name is Sanjaya
