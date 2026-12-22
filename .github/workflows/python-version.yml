@@ -1,0 +1,14 @@
+name: Python version check
+
+on:
+  push:
+    branches: [short-python-version]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v7
+        with:
+          python-version: 3.10
+      - run: python --version
