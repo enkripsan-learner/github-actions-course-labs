@@ -1,0 +1,13 @@
+{
+  "name": "tiny-shop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A very small shop app for your first real CI (Section 2)",
+  "scripts": {
+    "start": "node shop.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.23"
+  }
+}
