@@ -11,3 +11,7 @@ jobs:
     steps:
       - name: Files before checkout
         run: ls
+      - name: Get the code
+        uses: actions/checkout@v7
+      - name: Files after checkout
+        run: ls
