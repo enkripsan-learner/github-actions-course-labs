@@ -4,7 +4,7 @@ const dayjs = require("dayjs");
 function cartTotal(items) {
   let total = 0;
   for (const item of items) {
-    total = total + item.price * item.quantity;
+    total = total + item.price;
   }
   return total;
 }
