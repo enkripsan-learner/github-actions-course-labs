@@ -1,0 +1,19 @@
+# Lessons 2.3 and 2.4: your first workflow.
+# To run it, save it as .github/workflows/first-workflow.yml
+name: My first workflow
+
+on: push
+
+permissions:
+  contents: read
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say hello
+        run: echo "Hello from my first workflow!"
+      - name: Show the computer
+        run: |
+          uname -a
+          date
