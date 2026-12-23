@@ -1,0 +1,17 @@
+name: My first workflow
+
+on: push
+
+permissions:
+  contents: read
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say hello
+        run: echo "Hello from my first workflow!"
+      - name: Show the computer
+        run: |
+          uname -a
+          date
