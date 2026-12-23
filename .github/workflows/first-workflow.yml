@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Say hello
-        run: echo "Hello from my first workflow!"
+        run: ehco "Hello from my first workflow!"
       - name: Show the computer
         run: |
           uname -a
