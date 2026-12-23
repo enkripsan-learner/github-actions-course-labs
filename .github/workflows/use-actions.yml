@@ -1,0 +1,13 @@
+name: Use actions
+
+on: push
+
+permissions:
+  contents: read
+
+jobs:
+  look-around:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Files before checkout
+        run: ls
